@@ -2,7 +2,7 @@
 
 这是一个视频解析油猴脚本使用指南，适合需要视频播放辅助、页面广告净化和浏览器增强功能的用户。
 
-*本文持续整理中，最近整理于 2026-06-18。*
+*本文持续整理中，最近整理于 2026-12-30。*
 
 酥瓣 SubanScript 支持 PC、安卓、iOS 多端安装，一次配置后即可在支持的网站中使用。
 
@@ -16,7 +16,7 @@
 
 ## 🚀 安装入口
 
-👉 官方安装页：<https://suban.vip/install>
+👉 官方安装页：[suban.vip/install](https://www.suban.vip/install?utm_source=github&utm_campaign=video-parser-userscript)
 
 ## 🎁 新用户试用
 
@@ -24,6 +24,6 @@
 
 ## 💬 使用帮助
 
-安装失败、脚本不显示、播放异常，可联系 TG 客服：
+安装失败、脚本不显示、播放异常，先看官方频道的维护公告：
 
-👉 <https://t.me/suban_support>
+👉 酥瓣官方频道 [suban.vip/channel](https://www.suban.vip/channel)
